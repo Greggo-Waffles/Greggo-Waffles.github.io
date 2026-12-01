@@ -4,12 +4,19 @@ title: Event Tracker
 ---
 <h1>Event Tracker App</h1>
 <h4>Features:</h4>
--User Login with  hashed passwords<br>
+-User Login with hashed passwords<br>
 -Places API integration<br>
 -Native date and time picker<br>
 -Local Notifications<br>
 -Group codes to share events across multiple users<br>
 -Firebase Crashlytics<br><br>
+
+<p>Tech:</p>
+<p>
+<ul>
+<li>OpenGL</li>
+<li>C++</li>
+</ul>
 
 <br>This artifact is a basic event tracker that I first completed for Mobile Architecture in August of 2025. It can handle multiple user accounts on a single device. It had basic event entry functionality. It was designed to have SMS notification features. The event entry activity screen took everything as text in boxes. The event list activity was set up to use cards, so if it was full, it would scroll.<br>
 
