@@ -14,8 +14,11 @@ title: Event Tracker
 <p>Tech:</p>
 <p>
 <ul>
-<li>OpenGL</li>
-<li>C++</li>
+<li>Android</li>
+<li>Java</li>
+<li>Google Cloud</li>
+<li>Firebase</li>
+<li>SQLite</li>
 </ul>
 
 <br>This artifact is a basic event tracker that I first completed for Mobile Architecture in August of 2025. It can handle multiple user accounts on a single device. It had basic event entry functionality. It was designed to have SMS notification features. The event entry activity screen took everything as text in boxes. The event list activity was set up to use cards, so if it was full, it would scroll.<br>
@@ -44,6 +47,7 @@ I also cleaned things up. I removed my testing Toast popups. I removed older imp
 
 <a href="https://github.com/Greggo-Waffles/EventTracker">Event Tracker Repository</a>
 
+
 <strong>Requirements and Privacy:</strong> Android 12 or higher required. This app uses Firebase Crashlytics for crash reporting, which collects device information including device model, OS version, and crash diagnostics. <strong>Sideloading on unsupported Android versions will result in crashes</strong><br><br> 
 
 <div style="background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:1.5rem 1.75rem;margin:2rem 0;font-family:sans-serif;">
@@ -58,3 +62,4 @@ I also cleaned things up. I removed my testing Toast popups. I removed older imp
   </a>
   <span style="display:block;margin-top:8px;font-size:12px;color:#9ca3af;">gepittman1+dev@gmail.com</span>
 </div>
+
